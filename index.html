@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,7 +18,7 @@
         <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
         Smokvica, Korčula &bull; Croatia
       </span>
-      <span class="topbar-tag">Genealogy &amp; Family History Research</span>
+      <span class="topbar-tag" data-i18n="topbar.tag">Genealogy &amp; Family History Research</span>
     </div>
   </div>
 
@@ -33,15 +33,18 @@
         </span>
         <span class="brand-name">Zrnovo Research <span class="brand-accent">Croatia</span></span>
       </a>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="nav-actions">
+        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch to Croatian" aria-pressed="false">HR</button>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
       <nav class="nav-links" id="nav-links" aria-label="Primary">
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#areas">Service Areas</a>
-        <a href="#process">How It Works</a>
-        <a href="#contact" class="btn btn-small btn-primary">Get in Touch</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#areas" data-i18n="nav.areas">Service Areas</a>
+        <a href="#process" data-i18n="nav.process">How It Works</a>
+        <a href="#contact" class="btn btn-small btn-primary" data-i18n="nav.contact">Get in Touch</a>
       </nav>
     </div>
   </header>
@@ -73,33 +76,33 @@
       <div class="hero-overlay"></div>
     </div>
     <div class="container hero-content">
-      <p class="eyebrow hero-eyebrow">
+      <p class="eyebrow hero-eyebrow" data-i18n="hero.eyebrow">
         <span class="eyebrow-line" aria-hidden="true"></span>
         Based on the island of Korčula
       </p>
-      <h1 class="hero-title">Discover your <em>Croatian</em> roots.</h1>
-      <p class="hero-lead">
+      <h1 class="hero-title" data-i18n="hero.title">Discover your <em>Croatian</em> roots.</h1>
+      <p class="hero-lead" data-i18n="hero.lead">
         Personal, on-the-ground genealogy research across the Dalmatian coast and beyond &mdash; 
         helping you uncover the stories, records, and places your family comes from.
       </p>
       <div class="hero-actions">
-        <a href="#contact" class="btn btn-primary">Request a consultation</a>
-        <a href="#services" class="btn btn-outline-light">Explore services</a>
+        <a href="#contact" class="btn btn-primary" data-i18n="hero.cta">Request a consultation</a>
+        <a href="#services" class="btn btn-outline-light" data-i18n="hero.cta2">Explore services</a>
       </div>
       <div class="hero-trust">
         <div class="trust-item">
-          <span class="trust-number">Local</span>
-          <span class="trust-label">On-island research</span>
+          <span class="trust-number" data-i18n="hero.trust1num">Local</span>
+          <span class="trust-label" data-i18n="hero.trust1label">On-island research</span>
         </div>
         <div class="trust-divider" aria-hidden="true"></div>
         <div class="trust-item">
-          <span class="trust-number">Personal</span>
-          <span class="trust-label">Family-focused approach</span>
+          <span class="trust-number" data-i18n="hero.trust2num">Personal</span>
+          <span class="trust-label" data-i18n="hero.trust2label">Family-focused approach</span>
         </div>
         <div class="trust-divider" aria-hidden="true"></div>
         <div class="trust-item">
-          <span class="trust-number">Croatia</span>
-          <span class="trust-label">Coast &amp; inland records</span>
+          <span class="trust-number" data-i18n="hero.trust3num">Croatia</span>
+          <span class="trust-label" data-i18n="hero.trust3label">Coast &amp; inland records</span>
         </div>
       </div>
     </div>
@@ -121,19 +124,19 @@
         </div>
       </div>
       <div class="about-content">
-        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>About</p>
-        <h2 class="section-title">A personal connection to Croatian heritage.</h2>
-        <p class="lead-text">
+        <p class="eyebrow" data-i18n="about.eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>About</p>
+        <h2 class="section-title" data-i18n="about.title">A personal connection to Croatian heritage.</h2>
+        <p class="lead-text" data-i18n="about.lead">
           Zrnovo Research Croatia is a small, personal genealogy service based in the village of 
           <strong>Smokvica</strong> on the island of <strong>Korčula</strong>.
         </p>
-        <p>
+        <p data-i18n="about.p1">
           I'm <strong>Tania Matulović-Mahoney</strong>. Originally from New Zealand, I moved to Korčula 
           a few years ago to be closer to my own family's roots. That journey &mdash; searching through 
           records, walking the same streets as my ancestors, and piecing together family stories &mdash; 
           is what inspired me to help others do the same.
         </p>
-        <p>
+        <p data-i18n="about.p2">
           Whether you're a member of the Croatian diaspora wanting to understand where you come from, 
           or someone looking to trace a specific family line, I offer thoughtful, local research with 
           the care and attention your family history deserves.
@@ -144,7 +147,7 @@
           </div>
           <div>
             <p class="signature-name">Tania Matulović-Mahoney</p>
-            <p class="signature-role">Researcher &amp; Founder</p>
+            <p class="signature-role" data-i18n="about.role">Researcher &amp; Founder</p>
           </div>
         </div>
       </div>
@@ -155,89 +158,103 @@
   <section class="section section-services" id="services">
     <div class="container">
       <div class="section-heading section-heading-center">
-        <p class="eyebrow eyebrow-center"><span class="eyebrow-line" aria-hidden="true"></span>Services<span class="eyebrow-line" aria-hidden="true"></span></p>
-        <h2 class="section-title">How I can help</h2>
-        <p class="section-lead">Every family search is different. I tailor the research to your goals, whether you're just beginning or looking for a specific record.</p>
+        <p class="eyebrow eyebrow-center" data-i18n="services.eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Services<span class="eyebrow-line" aria-hidden="true"></span></p>
+        <h2 class="section-title" data-i18n="services.title">How I can help</h2>
+        <p class="section-lead" data-i18n="services.lead">Every family search is different. The scope can be as small or as large as you need &mdash; from a single record to a full family file.</p>
       </div>
       <div class="services-grid">
         <article class="service-card">
           <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8 11h6M11 8v6"/></svg>
+          </div>
+          <h3 data-i18n="services.s1.title">Ancestry Research</h3>
+          <p data-i18n="services.s1.text">Research for diaspora and anyone wanting to trace their ancestry, with a special focus on Korčula, the Dubrovnik-Neretva region, and the Dalmatian coast &mdash; and searches further afield where needed.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg>
+          </div>
+          <h3 data-i18n="services.s2.title">Official Records &amp; Certificates</h3>
+          <p data-i18n="services.s2.text">Sourcing birth and marriage certificates or records from archive offices and arranging delivery to clients.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
+          </div>
+          <h3 data-i18n="services.s3.title">Online Record Searches</h3>
+          <p data-i18n="services.s3.text">Supplying birth, death, and marriage records from online sources when they are not required for official purposes such as citizenship applications.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/><path d="M9 13h6M12 10v6"/></svg>
           </div>
-          <h3>Family History Research</h3>
-          <p>Trace your family line through Croatian records, building a clear picture of where your ancestors came from and how their story unfolded.</p>
+          <h3 data-i18n="services.s4.title">Family Trees &amp; Ancestral Reports</h3>
+          <p data-i18n="services.s4.text">Creating a full ancestral file, or preparing genealogy reports of full ancestry or descendancy for a particular couple. Ancestral reports can also be helpful for citizenship applications.</p>
         </article>
         <article class="service-card">
           <div class="service-icon">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 11h5M18.5 8.5v5"/></svg>
           </div>
-          <h3>Archival &amp; Church Records</h3>
-          <p>Locate and review birth, marriage, and death records from local parishes, municipal archives, and state holdings where available.</p>
+          <h3 data-i18n="services.s5.title">Finding Living Relatives</h3>
+          <p data-i18n="services.s5.text">Helping locate living relatives where possible, especially on Korčula and the Pelješac peninsula.</p>
         </article>
         <article class="service-card">
           <div class="service-icon">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/><path d="M17 9h3M18.5 7.5v3"/></svg>
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
           </div>
-          <h3>Ancestry &amp; Diaspora Support</h3>
-          <p>Support for people of Croatian descent abroad who want to reconnect with their heritage, family village, or ancestral history.</p>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-          </div>
-          <h3>Local Knowledge &amp; Context</h3>
-          <p>On-the-ground insight from someone living in Korčula &mdash; including local place names, family connections, and the historical context behind the records.</p>
+          <h3 data-i18n="services.s6.title">Graveyard &amp; Village Visits</h3>
+          <p data-i18n="services.s6.text">Visiting graveyards and villages to photograph family graves and key places where your ancestors lived.</p>
         </article>
       </div>
-      <p class="services-note">Not sure where to start? <a href="#contact" class="inline-link">Send a message</a> and we can talk through what you're looking for.</p>
+      <p class="services-note" data-i18n="services.note">Not sure where to start? <a href="#contact" class="inline-link">Send a message</a> and we can talk through what you're looking for.</p>
     </div>
   </section>  <!-- Service Areas -->
   <section class="section section-areas" id="areas">
     <div class="container areas-grid">
       <div class="areas-content">
-        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Service areas</p>
-        <h2 class="section-title">Rooted in Korčula, researching across the coast.</h2>
-        <p class="lead-text">
-          Based in Smokvica on Korčula, my main research focus is the <strong>Dubrovnik-Neretva</strong> region &mdash; 
-          with experience and family connections extending along the Croatian coast and into inland communities.
+        <p class="eyebrow" data-i18n="areas.eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Service areas</p>
+        <h2 class="section-title" data-i18n="areas.title">Rooted in Korčula, researching across the coast.</h2>
+        <p class="lead-text" data-i18n="areas.lead">
+          Based in Smokvica on Korčula, my special focus is <strong>Korčula</strong> and the <strong>Dubrovnik-Neretva</strong> region &mdash; 
+          with research extending up the Dalmatian coast and to other areas wherever the need is.
         </p>
         <ul class="area-list">
           <li class="area-item area-primary">
             <span class="area-dot" aria-hidden="true"></span>
             <div>
-              <span class="area-name">Dubrovnik-Neretva County</span>
-              <span class="area-note">Main focus area, including Korčula and the Pelješac peninsula</span>
+              <span class="area-name" data-i18n="areas.a1.name">Korčula &amp; Dubrovnik-Neretva County</span>
+              <span class="area-note" data-i18n="areas.a1.note">Special focus, including the Pelješac peninsula</span>
             </div>
           </li>
           <li class="area-item">
             <span class="area-dot" aria-hidden="true"></span>
             <div>
-              <span class="area-name">Split-Dalmatia County</span>
-              <span class="area-note">Coastal and island communities</span>
+              <span class="area-name" data-i18n="areas.a2.name">Split-Dalmatia County</span>
+              <span class="area-note" data-i18n="areas.a2.note">Coastal and island communities</span>
             </div>
           </li>
           <li class="area-item">
             <span class="area-dot" aria-hidden="true"></span>
             <div>
-              <span class="area-name">Zadar County &amp; the northern coast</span>
-              <span class="area-note">Up to Novi Vinodolski</span>
+              <span class="area-name" data-i18n="areas.a3.name">Zadar County &amp; the northern coast</span>
+              <span class="area-note" data-i18n="areas.a3.note">Up to Novi Vinodolski (including islands such as Olib and the Preko area)</span>
             </div>
           </li>
           <li class="area-item">
             <span class="area-dot" aria-hidden="true"></span>
             <div>
-              <span class="area-name">Selected inland areas</span>
-              <span class="area-note">Places connected to extended family origins</span>
+              <span class="area-name" data-i18n="areas.a4.name">Other areas across Croatia</span>
+              <span class="area-note" data-i18n="areas.a4.note">Research can extend wherever your family story leads</span>
             </div>
           </li>
         </ul>
-        <p class="areas-footnote">If your family's place of origin isn't listed, feel free to get in touch &mdash; I'll let you know honestly if I can help.</p>
+        <p class="areas-footnote" data-i18n="areas.footnote">If your family's place of origin isn't listed, feel free to get in touch &mdash; I can search wherever the need is and will let you know honestly what’s possible.</p>
       </div>
       <div class="areas-visual">
         <div class="map-card">
           <div class="map-card-top">
             <span class="map-card-label">Croatia</span>
-            <span class="map-card-label-sub">Dalmatian Coast</span>
+            <span class="map-card-label-sub" data-i18n="areas.maplabel">Dalmatian Coast</span>
           </div>
           <!-- Stylised coastal map graphic -->
           <svg class="coast-map" viewBox="0 0 420 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stylised map showing the Dalmatian coast research area from Dubrovnik-Neretva up to Novi Vinodolski">
@@ -293,8 +310,8 @@
             <text x="70" y="480" font-family="DM Sans, sans-serif" font-size="10" fill="#1a3a6b" opacity="0.35" letter-spacing="2">RESEARCH AREA</text>
           </svg>
           <div class="map-card-bottom">
-            <span class="map-legend"><span class="legend-dot legend-dot-red"></span>Main focus</span>
-            <span class="map-legend"><span class="legend-dot legend-dot-blue"></span>Extended area</span>
+            <span class="map-legend" data-i18n="areas.legend1"><span class="legend-dot legend-dot-red"></span>Main focus</span>
+            <span class="map-legend" data-i18n="areas.legend2"><span class="legend-dot legend-dot-blue"></span>Extended area</span>
           </div>
         </div>
       </div>
@@ -305,25 +322,25 @@
   <section class="section section-process" id="process">
     <div class="container">
       <div class="section-heading section-heading-center">
-        <p class="eyebrow eyebrow-center"><span class="eyebrow-line" aria-hidden="true"></span>How it works<span class="eyebrow-line" aria-hidden="true"></span></p>
-        <h2 class="section-title">A simple, personal process</h2>
-        <p class="section-lead">Genealogy research takes patience and care. Here's how we'll work together.</p>
+        <p class="eyebrow eyebrow-center" data-i18n="process.eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>How it works<span class="eyebrow-line" aria-hidden="true"></span></p>
+        <h2 class="section-title" data-i18n="process.title">A simple, personal process</h2>
+        <p class="section-lead" data-i18n="process.lead">Genealogy research takes patience and care. Here's how we'll work together.</p>
       </div>
       <div class="process-grid">
         <div class="process-step">
           <div class="process-num">01</div>
-          <h3>Share what you know</h3>
-          <p>Tell me about your family &mdash; names, places, dates, stories, or even just a hunch. Every detail helps.</p>
+          <h3 data-i18n="process.s1.title">Share what you know</h3>
+          <p data-i18n="process.s1.text">Tell me about your family &mdash; names, places, dates, stories, or even just a hunch. Every detail helps.</p>
         </div>
         <div class="process-step">
           <div class="process-num">02</div>
-          <h3>I research locally</h3>
-          <p>I search relevant records, archives, and local sources, using on-the-ground knowledge of the area and its history.</p>
+          <h3 data-i18n="process.s2.title">I research locally</h3>
+          <p data-i18n="process.s2.text">I search relevant records, archives, and local sources, using on-the-ground knowledge of the area and its history.</p>
         </div>
         <div class="process-step">
           <div class="process-num">03</div>
-          <h3>You receive the findings</h3>
-          <p>I share what I've found in a clear, organised way &mdash; with context, copies of records where possible, and next steps.</p>
+          <h3 data-i18n="process.s3.title">You receive the findings</h3>
+          <p data-i18n="process.s3.text">I share what I've found in a clear, organised way &mdash; with context, copies of records where possible, and next steps.</p>
         </div>
       </div>
     </div>
@@ -333,9 +350,9 @@
   <section class="section section-contact" id="contact">
     <div class="container contact-grid">
       <div class="contact-intro">
-        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Get in touch</p>
-        <h2 class="section-title">Let's find your story.</h2>
-        <p class="lead-text">
+        <p class="eyebrow" data-i18n="contact.eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Get in touch</p>
+        <h2 class="section-title" data-i18n="contact.title">Let's find your story.</h2>
+        <p class="lead-text" data-i18n="contact.lead">
           If you have a family name, a village, or just a question about where to begin, I'd love to hear from you. 
           There's no obligation &mdash; just a friendly conversation about what's possible.
         </p>
@@ -345,7 +362,7 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
             </div>
             <div>
-              <p class="contact-detail-label">Based in</p>
+              <p class="contact-detail-label" data-i18n="contact.basedin">Based in</p>
               <p class="contact-detail-value">Smokvica, Korčula, Croatia</p>
             </div>
           </div>
@@ -354,37 +371,55 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z" fill="none" stroke="none"/><path d="M4 6h16v12H4z"/><path d="m22 6-10 7L2 6"/></svg>
             </div>
             <div>
-              <p class="contact-detail-label">Email</p>
-              <p class="contact-detail-value"><a class="contact-link" href="mailto:hello@zrnovoresearch.com">hello@zrnovoresearch.com</a> <span class="placeholder-note">(placeholder)</span></p>
+              <p class="contact-detail-label" data-i18n="contact.email">Email</p>
+              <p class="contact-detail-value"><a class="contact-link" href="mailto:tania_matulovich@yahoo.co.nz">tania_matulovich@yahoo.co.nz</a></p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92Z"/></svg>
+            </div>
+            <div>
+              <p class="contact-detail-label" data-i18n="contact.phone">Phone (local / Croatia)</p>
+              <p class="contact-detail-value"><a class="contact-link" href="tel:+385958617900">+385 95 861 7900</a></p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></svg>
+            </div>
+            <div>
+              <p class="contact-detail-label" data-i18n="contact.whatsapp">WhatsApp</p>
+              <p class="contact-detail-value"><a class="contact-link" href="https://wa.me/64275822579" target="_blank" rel="noopener">+64 27 582 2579</a></p>
             </div>
           </div>
         </div>
-        <p class="contact-lang-note">
+        <p class="contact-lang-note" data-i18n="contact.langnote">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="vertical-align:-2px; margin-right:6px;"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg>
           Happy to correspond in English.
         </p>
       </div>
       <div class="contact-card">
-        <form class="enquiry-form" id="enquiry-form" action="mailto:hello@zrnovoresearch.com" method="post" enctype="text/plain">
-          <h3 class="form-title">Send an enquiry</h3>
+        <form class="enquiry-form" id="enquiry-form" action="mailto:tania_matulovich@yahoo.co.nz" method="post" enctype="text/plain">
+          <h3 class="form-title" data-i18n="form.title">Send an enquiry</h3>
           <label class="field">
-            <span class="field-label">Your name</span>
-            <input type="text" name="name" class="field-input" placeholder="Your full name" required>
+            <span class="field-label" data-i18n="form.name">Your name</span>
+            <input type="text" name="name" class="field-input" placeholder="Your full name" data-i18n-placeholder="form.name.ph" required>
           </label>
           <label class="field">
-            <span class="field-label">Email address</span>
-            <input type="email" name="email" class="field-input" placeholder="you@example.com" required>
+            <span class="field-label" data-i18n="form.email">Email address</span>
+            <input type="email" name="email" class="field-input" placeholder="you@example.com" data-i18n-placeholder="form.email.ph" required>
           </label>
           <label class="field">
-            <span class="field-label">Family name or place of origin <span class="optional">(if known)</span></span>
-            <input type="text" name="family_origin" class="field-input" placeholder="e.g. Matulović, Smokvica">
+            <span class="field-label" data-i18n="form.origin">Family name or place of origin <span class="optional">(if known)</span></span>
+            <input type="text" name="family_origin" class="field-input" placeholder="e.g. Matulović, Smokvica" data-i18n-placeholder="form.origin.ph">
           </label>
           <label class="field">
-            <span class="field-label">How can I help?</span>
-            <textarea name="message" class="field-input field-textarea" rows="5" placeholder="Tell me a little about what you're looking for..." required></textarea>
+            <span class="field-label" data-i18n="form.message">How can I help?</span>
+            <textarea name="message" class="field-input field-textarea" rows="5" placeholder="Tell me a little about what you're looking for..." data-i18n-placeholder="form.message.ph" required></textarea>
           </label>
-          <button type="submit" class="btn btn-primary btn-full">Send enquiry</button>
-          <p class="form-note">This form opens your email app with the details pre-filled. You can also email directly.</p>
+          <button type="submit" class="btn btn-primary btn-full" data-i18n="form.submit">Send enquiry</button>
+          <p class="form-note" data-i18n="form.note">This form opens your email app with the details pre-filled. You can also email directly.</p>
         </form>
       </div>
     </div>
@@ -395,14 +430,14 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <p class="footer-name">Zrnovo Research <span class="brand-accent">Croatia</span></p>
-        <p class="footer-tagline">Genealogy &amp; family history research</p>
+        <p class="footer-tagline" data-i18n="footer.tagline">Genealogy &amp; family history research</p>
       </div>
       <div class="footer-meta">
         <p>Smokvica, Korčula, Croatia</p>
         <p class="footer-small">&copy; <span id="year"></span> Zrnovo Research Croatia. All rights reserved.</p>
       </div>
       <div class="footer-back">
-        <a href="#home" class="back-to-top">Back to top &uarr;</a>
+        <a href="#home" class="back-to-top" data-i18n="footer.back">Back to top &uarr;</a>
       </div>
     </div>
     <div class="footer-stripe" aria-hidden="true">
